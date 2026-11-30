@@ -1,6 +1,6 @@
-# Computational Thinking (CT) Assessment from Code Processes with Large Language Models
+# CT Assessment from Programming Processes and Code Snapshots with Large Language Models
 
-This repo contains all the code used for the paper, "Computational Thinking Assessment from Code Processes with Large Language Models"
+This repo contains all the code used for the paper, "Computational Thinking Assessment from Programming Processes and Code Snapshots with Large Language Models"
 
 
 ## Files:
